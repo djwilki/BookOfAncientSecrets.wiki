@@ -1,1 +1,4 @@
 # Frontend Routes
+
+* /home
+* /
