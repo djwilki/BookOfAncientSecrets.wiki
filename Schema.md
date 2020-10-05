@@ -1,1 +1,1 @@
-[[drawSQL-export-2020-10-05_18_12_db_schema.png|alt=octocat]]
+[[Book_of_Ancient_Secrets_db_schema.png |alt=octocat]]
