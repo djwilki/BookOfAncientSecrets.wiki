@@ -1,7 +1,4 @@
 # Sample Redux Store State
-
-# Database Schema
-'''
 * {
 * * session: {
 * * * userId: 1,
@@ -17,4 +14,3 @@
 * * * displayModal: true
 * * }
 * }
-'''
