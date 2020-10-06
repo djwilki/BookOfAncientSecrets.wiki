@@ -1,27 +1,25 @@
 # Frontend Routes
 
-* /home
-
-
+* /home  
 Homepage that will direct the user to either create or play pages.
 
-* /play
+* /play  
 Lists available adventures to start.
 
-* /play/:id
+* /play/:id  
 Where the player goes to start an individual adventure, the entire adventure will be accessed from here. 
 
-* /create
+* /create  
 Page that will prompt the user to either create an adventure or character
 
-* /create/adventure
+* /create/adventure  
 Lists all pages in the current adventure
 
-* /create/adventure/:id
+* /create/adventure/:id  
 Allows creation / editing of an individual page
 
-* /create/characters
+* /create/characters  
 Lists all characters 
 
-* /create/characters/:id
+* /create/characters/:id  
 Allows creation / editing of an individual character
