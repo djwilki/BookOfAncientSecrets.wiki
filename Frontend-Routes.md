@@ -1,6 +1,8 @@
 # Frontend Routes
 
 * /home
+
+
 Homepage that will direct the user to either create or play pages.
 
 * /play
