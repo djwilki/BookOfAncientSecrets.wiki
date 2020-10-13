@@ -19,3 +19,4 @@
 * Dungeon Masters can add images to their adventures - 2days
 * Players can keep a history of their outcomes! - 2 days
 * Dungeon Master can control who their adventures are shared with, rather than public / private. - 2 days
+* Back button to revert state to previous page?
