@@ -15,27 +15,25 @@
 | ----------- | ----------- |----------- |
 | id | Title       ||
 | title   | Text        ||
-|attributes|Integer||
-|features|Text||
-|actions|Text||
+|description|Text||
 |ownerId|Integer||
+|published|Boolean||
+
+## Pages
+| Column Name| Data Type |Details |
+| ----------- | ----------- |----------- |
+| id | Title       ||
+| name   | Text        ||
+|title|Text||
+|adventureId|Integer||
+|content|Text||
 
 ## Characters
 | Column Name| Data Type |Details |
 | ----------- | ----------- |----------- |
 | id | Title       ||
 | name   | Text        ||
-|attributes|Integer||
-|features|Text||
-|actions|Text||
-|ownerId|Integer||
-
-## Characters
-| Column Name| Data Type |Details |
-| ----------- | ----------- |----------- |
-| id | Title       ||
-| name   | Text        ||
-|attributes|Integer||
-|features|Text||
-|actions|Text||
-|ownerId|Integer||
+|text|Integer||
+|toId|Integer||
+|fromId|Integer||
+|ownerId|Text||
