@@ -1,7 +1,9 @@
 {
+
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;session: {
-    userId: 1,
-    username: 'Owen'
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    userId: 1,
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    username: 'Owen'
   },
   entities: {
     users: {},
