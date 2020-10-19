@@ -10,3 +10,33 @@
 |features|Text||
 |actions|Text||
 |ownerId|Integer||
+
+## Characters
+| Column Name| Data Type |Details |
+| ----------- | ----------- |----------- |
+| id | Title       ||
+| name   | Text        ||
+|attributes|Integer||
+|features|Text||
+|actions|Text||
+|ownerId|Integer||
+
+## Characters
+| Column Name| Data Type |Details |
+| ----------- | ----------- |----------- |
+| id | Title       ||
+| name   | Text        ||
+|attributes|Integer||
+|features|Text||
+|actions|Text||
+|ownerId|Integer||
+
+## Characters
+| Column Name| Data Type |Details |
+| ----------- | ----------- |----------- |
+| id | Title       ||
+| name   | Text        ||
+|attributes|Integer||
+|features|Text||
+|actions|Text||
+|ownerId|Integer||
