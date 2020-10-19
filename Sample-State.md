@@ -1,7 +1,5 @@
 {
-
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;session: {
-
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    userId: 1,
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;    username: 'Owen'
   },
