@@ -1,4 +1,4 @@
-[[Book_of_Ancient_Secrets_db_schema2.png |alt=octocat]]
+[[Book_of_Ancient_Secrets_db_schema.png |alt=octocat]]
 
 
 ## Users
