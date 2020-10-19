@@ -29,20 +29,6 @@
         ownerId: 1,
         title: 'THE BLACK SPOT AGAIN - 2'
       },
-      '3': {
-        adventureId: 1,
-        content: ',
-        id: 3,
-        ownerId: 1,
-        title: 'THE BLACK SPOT AGAIN - 3'
-      },
-      '4': {
-        adventureId: 1,
-        content: '',
-        id: 4,
-        ownerId: 1,
-        title: 'THE BLACK SPOT AGAIN - 4'
-      },
       '5': {
         adventureId: 1,
         content: 'But really, how?',
@@ -76,20 +62,6 @@
       '4': {
         fromId: 2,
         id: 4,
-        ownerId: 1,
-        text: 'PERSUASION (CHARISMA) DC 1 FAIL',
-        toId: 5
-      },
-      '5': {
-        fromId: 3,
-        id: 5,
-        ownerId: 1,
-        text: 'PERSUASION (CHARISMA) DC 1 PASS',
-        toId: 4
-      },
-      '6': {
-        fromId: 3,
-        id: 6,
         ownerId: 1,
         text: 'PERSUASION (CHARISMA) DC 1 FAIL',
         toId: 5
